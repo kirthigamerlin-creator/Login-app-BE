@@ -51,7 +51,7 @@ app.post('/api/login', (req, res) => {
 // POST - Signup call
 app.post('/api/signup', (req, res) => {
     const {name, email, password} = req.body;
-    const user = users.find(user => user.email === email && user.password === password);
+    const user = users.find(user => user.email === email);
     if (!user) {
         users.push({
             id: users.length + 1,
